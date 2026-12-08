@@ -1,0 +1,159 @@
+{
+  "recipe_id": "grilled-chicken-roasted-potatoes-vegetables",
+  "batch": 21,
+  "title": "Grilled Chicken with Roasted Potatoes & Vegetables",
+  "images": [
+    "finished.webp",
+    "step-01.webp",
+    "step-02.webp",
+    "step-03.webp",
+    "step-04.webp",
+    "step-05.webp",
+    "step-06.webp"
+  ],
+  "steps": [
+    "Prepare ingredients",
+    "Marinate chicken",
+    "Roast potatoes",
+    "Grill chicken",
+    "Roast vegetables",
+    "Plate and serve"
+  ],
+  "status": "provisional",
+  "limitations": "Cropped storyboard; final panel is another plated view, not active assembly. Exact visual weights unverified; app integration untested.",
+  "servings": 1,
+  "prep_minutes": 15,
+  "cook_minutes": 35,
+  "ingredients": [
+    {
+      "name": "Skinless chicken breast",
+      "quantity": 200,
+      "unit": "g",
+      "weight_basis": "cooked"
+    },
+    {
+      "name": "Potatoes",
+      "quantity": 200,
+      "unit": "g",
+      "weight_basis": "cooked"
+    },
+    {
+      "name": "Broccoli",
+      "quantity": 80,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Carrots",
+      "quantity": 60,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Zucchini",
+      "quantity": 30,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Red bell pepper",
+      "quantity": 30,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Olive oil",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Garlic",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Lemon juice",
+      "quantity": 15,
+      "unit": "ml",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Smoked paprika",
+      "quantity": 2,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Dried rosemary",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Black pepper",
+      "quantity": 0.5,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Salt",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Fresh parsley",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Prepare ingredients",
+      "instruction": "Prepare enough raw chicken and potatoes to yield 200 g cooked each. Weigh 200 g raw vegetables, chop them and measure seasonings. Keep raw chicken separate.",
+      "image": "step-01.webp"
+    },
+    {
+      "step": 2,
+      "title": "Marinate chicken",
+      "instruction": "Mix lemon juice, garlic, paprika, rosemary, pepper, salt and 2 g oil. Coat chicken and refrigerate 30 minutes.",
+      "image": "step-02.webp"
+    },
+    {
+      "step": 3,
+      "title": "Roast potatoes",
+      "instruction": "Toss potato wedges with 2 g oil and a portion of the measured seasonings. Roast at 220\u00b0C for 25\u201335 minutes until tender. Weigh 200 g cooked.",
+      "image": "step-03.webp"
+    },
+    {
+      "step": 4,
+      "title": "Grill chicken",
+      "instruction": "Grill over medium-high heat until the thickest part reaches 74\u00b0C (165\u00b0F). Rest, slice and weigh 200 g cooked.",
+      "image": "step-04.webp"
+    },
+    {
+      "step": 5,
+      "title": "Roast vegetables",
+      "instruction": "Toss broccoli, carrots, zucchini and pepper with remaining 1 g oil. Roast at 220\u00b0C for 15\u201320 minutes until tender.",
+      "image": "step-05.webp"
+    },
+    {
+      "step": 6,
+      "title": "Plate and serve",
+      "instruction": "Serve 200 g cooked chicken, 200 g cooked potatoes and all vegetables. Garnish with parsley. Do not use image to measure portions.",
+      "image": "step-06.webp"
+    }
+  ],
+  "nutrition_estimate": {
+    "kcal": 625,
+    "protein_g": 71,
+    "carbohydrate_g": 57,
+    "fat_g": 13,
+    "fiber_g": 10
+  },
+  "nutrition_note": "Approximate generic food composition; cooked chicken and potatoes, raw vegetables, all oil counted."
+}

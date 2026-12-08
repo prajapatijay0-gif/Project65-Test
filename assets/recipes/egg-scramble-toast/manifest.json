@@ -1,0 +1,141 @@
+{
+  "recipe_id": "egg-scramble-toast",
+  "batch": 1,
+  "title": "Egg scramble with toast and protein shake",
+  "images": [
+    "finished.webp",
+    "step-01.webp",
+    "step-02.webp",
+    "step-03.webp",
+    "step-04.webp",
+    "step-05.webp",
+    "step-06.webp"
+  ],
+  "steps": [
+    "Prepare ingredients",
+    "Sauté vegetables",
+    "Whisk eggs and egg whites",
+    "Cook scramble",
+    "Toast bread",
+    "Plate and serve"
+  ],
+  "status": "provisional",
+  "limitations": "Cropped from generated collage; exact weights and nutrition unverified; breakfast style and bread count require review. Ingredient additions and amounts for vegetables, oil and seasoning are proposed. Existing app has not been tested for reading this manifest.",
+  "servings": 1,
+  "prep_minutes": 5,
+  "cook_minutes": 10,
+  "ingredients": [
+    {
+      "name": "Whole eggs",
+      "quantity": 100,
+      "unit": "g",
+      "weight_basis": "raw, without shells; 2 eggs"
+    },
+    {
+      "name": "Egg whites",
+      "quantity": 150,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Whole wheat bread",
+      "quantity": 60,
+      "unit": "g",
+      "weight_basis": "as sold; 2 slices"
+    },
+    {
+      "name": "Bell peppers",
+      "quantity": 50,
+      "unit": "g",
+      "weight_basis": "raw, trimmed"
+    },
+    {
+      "name": "Spinach",
+      "quantity": 30,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Onion",
+      "quantity": 20,
+      "unit": "g",
+      "weight_basis": "raw, peeled"
+    },
+    {
+      "name": "Olive oil",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "before cooking"
+    },
+    {
+      "name": "Whey protein",
+      "quantity": 30,
+      "unit": "g",
+      "weight_basis": "dry powder; check scoop label"
+    },
+    {
+      "name": "Water",
+      "quantity": 250,
+      "unit": "ml",
+      "weight_basis": "for shake"
+    },
+    {
+      "name": "Salt",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Black pepper",
+      "quantity": 0.5,
+      "unit": "g",
+      "weight_basis": "ground"
+    }
+  ],
+  "step_details": [
+    {
+      "step": 1,
+      "title": "Prepare ingredients",
+      "instruction": "Weigh all ingredients before cooking. Dice 50 g bell peppers and 20 g onion; chop 30 g spinach. Measure 150 g egg whites and crack 2 eggs.",
+      "image": "step-01.webp"
+    },
+    {
+      "step": 2,
+      "title": "Sauté vegetables",
+      "instruction": "Heat 5 g olive oil in a nonstick pan over medium heat. Cook onion and peppers for 3–4 minutes; add spinach for 1 minute.",
+      "image": "step-02.webp"
+    },
+    {
+      "step": 3,
+      "title": "Whisk eggs and egg whites",
+      "instruction": "Whisk 2 eggs and 150 g egg whites with 1 g salt and 0.5 g black pepper for 30 seconds.",
+      "image": "step-03.webp"
+    },
+    {
+      "step": 4,
+      "title": "Cook scramble",
+      "instruction": "Reduce heat to medium-low. Add egg mixture to vegetables and gently stir for 3–5 minutes until fully set (71°C).",
+      "image": "step-04.webp"
+    },
+    {
+      "step": 5,
+      "title": "Toast bread",
+      "instruction": "Toast 2 slices (60 g) whole wheat bread for 2–3 minutes, without additional oil or butter.",
+      "image": "step-05.webp"
+    },
+    {
+      "step": 6,
+      "title": "Plate and serve",
+      "instruction": "Serve the entire scramble and both toast slices. Shake 30 g whey with 250 ml water for 20–30 seconds. This is one serving; no additional whey that day.",
+      "image": "step-06.webp"
+    }
+  ],
+  "nutrition_estimate": {
+    "kcal": 565.1,
+    "protein_g": 62.4,
+    "carbohydrate_g": 35.7,
+    "fat_g": 19.6,
+    "fiber_g": 6.4
+  },
+  "nutrition_note": "Estimated from typical food composition values, not independently verified; bread and whey labels may differ. Ignore nutrition text embedded in the generated collage."
+}

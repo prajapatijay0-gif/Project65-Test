@@ -1,0 +1,153 @@
+{
+  "recipe_id": "tofu-noodle-stir-fry",
+  "batch": 14,
+  "title": "Tofu Stir-Fry with Noodles & Vegetables",
+  "images": [
+    "finished.webp",
+    "step-01.webp",
+    "step-02.webp",
+    "step-03.webp",
+    "step-04.webp",
+    "step-05.webp",
+    "step-06.webp"
+  ],
+  "steps": [
+    "Marinate tofu",
+    "Sear tofu",
+    "Stir-fry vegetables",
+    "Prepare noodles",
+    "Combine",
+    "Serve"
+  ],
+  "status": "provisional",
+  "limitations": "Cropped storyboard; ingredient panel omitted; exact visual portions unverified; app integration untested.",
+  "servings": 1,
+  "prep_minutes": 15,
+  "cook_minutes": 20,
+  "ingredients": [
+    {
+      "name": "Firm tofu",
+      "quantity": 200,
+      "unit": "g",
+      "weight_basis": "drained"
+    },
+    {
+      "name": "Wheat noodles",
+      "quantity": 150,
+      "unit": "g",
+      "weight_basis": "cooked"
+    },
+    {
+      "name": "Broccoli",
+      "quantity": 80,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Carrots",
+      "quantity": 60,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Mixed red and yellow bell pepper",
+      "quantity": 60,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Red onion",
+      "quantity": 20,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Sesame oil",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Low-sodium soy sauce",
+      "quantity": 15,
+      "unit": "ml",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Garlic",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Ginger",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Spring onion",
+      "quantity": 10,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Sesame seeds",
+      "quantity": 3,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Black pepper",
+      "quantity": 0.5,
+      "unit": "g",
+      "weight_basis": "dry"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Marinate tofu",
+      "instruction": "Pat dry 200 g tofu and cube. Toss with 10 ml soy sauce, 5 g minced garlic, 5 g grated ginger and 0.5 g pepper. Rest 10 minutes.",
+      "image": "step-01.webp"
+    },
+    {
+      "step": 2,
+      "title": "Sear tofu",
+      "instruction": "Heat 3 g sesame oil in a nonstick pan over medium-high heat. Sear tofu for 6\u20138 minutes, turning until golden. Remove.",
+      "image": "step-02.webp"
+    },
+    {
+      "step": 3,
+      "title": "Stir-fry vegetables",
+      "instruction": "Add remaining 2 g oil, 80 g broccoli, 60 g carrots, 60 g mixed peppers and 20 g red onion. Stir-fry 4\u20135 minutes; add a splash of water if needed.",
+      "image": "step-03.webp"
+    },
+    {
+      "step": 4,
+      "title": "Prepare noodles",
+      "instruction": "Cook wheat noodles according to packet directions, drain and weigh 150 g cooked. Warm in the pan for 1 minute.",
+      "image": "step-04.webp"
+    },
+    {
+      "step": 5,
+      "title": "Combine",
+      "instruction": "Return vegetables and tofu to the pan with the noodles and remaining 5 ml soy sauce. Toss over medium-high heat for 2 minutes.",
+      "image": "step-05.webp"
+    },
+    {
+      "step": 6,
+      "title": "Serve",
+      "instruction": "Transfer the entire single serving to a bowl. Garnish with 10 g spring onion and 3 g sesame seeds.",
+      "image": "step-06.webp"
+    }
+  ],
+  "nutrition_estimate": {
+    "kcal": 658.0,
+    "protein_g": 47.4,
+    "carbohydrate_g": 65.0,
+    "fat_g": 27.9,
+    "fiber_g": 12.8
+  },
+  "nutrition_note": "Generic composition estimates; soy sauce approximated as 1 g/ml. Check actual tofu and noodle labels."
+}

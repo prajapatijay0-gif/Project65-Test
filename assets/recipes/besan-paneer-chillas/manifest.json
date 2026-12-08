@@ -1,0 +1,153 @@
+{
+  "recipe_id": "besan-paneer-chillas",
+  "batch": 13,
+  "title": "Besan Chillas with Paneer & Protein Shake",
+  "images": [
+    "finished.webp",
+    "step-01.webp",
+    "step-02.webp",
+    "step-03.webp",
+    "step-04.webp",
+    "step-05.webp",
+    "step-06.webp"
+  ],
+  "steps": [
+    "Mix batter",
+    "Prepare filling",
+    "Cook first side",
+    "Flip chilla",
+    "Add filling",
+    "Finish and serve"
+  ],
+  "status": "provisional",
+  "limitations": "Cropped storyboard; ingredient panel omitted; exact visual portions unverified; shake preparation written only; app integration untested.",
+  "servings": 1,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "ingredients": [
+    {
+      "name": "Besan",
+      "quantity": 60,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Paneer",
+      "quantity": 100,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Onion",
+      "quantity": 30,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Tomato",
+      "quantity": 40,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Coriander",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Green chilli",
+      "quantity": 3,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Ajwain",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Turmeric",
+      "quantity": 0.5,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Cooking oil",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Salt",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Water for batter",
+      "quantity": 100,
+      "unit": "ml",
+      "weight_basis": "approximate"
+    },
+    {
+      "name": "Chocolate whey protein",
+      "quantity": 30,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Water for shake",
+      "quantity": 250,
+      "unit": "ml",
+      "weight_basis": "as measured"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Mix batter",
+      "instruction": "Whisk 60 g besan, 100 ml water, ajwain, turmeric, half the onion, tomato, coriander, chilli and salt until smooth. Rest 5 minutes.",
+      "image": "step-01.webp"
+    },
+    {
+      "step": 2,
+      "title": "Prepare filling",
+      "instruction": "Crumble 100 g paneer and mix with the remaining onion, tomato, coriander, chilli and salt.",
+      "image": "step-02.webp"
+    },
+    {
+      "step": 3,
+      "title": "Cook first side",
+      "instruction": "Heat a nonstick pan over medium heat. Divide the 5 g oil and batter between two chillas. Spread half the batter thinly and cook 2\u20133 minutes.",
+      "image": "step-03.webp"
+    },
+    {
+      "step": 4,
+      "title": "Flip chilla",
+      "instruction": "Flip when set and cook another 1\u20132 minutes until golden and fully cooked. Repeat with remaining batter.",
+      "image": "step-04.webp"
+    },
+    {
+      "step": 5,
+      "title": "Add filling",
+      "instruction": "Divide paneer mixture equally between both chillas and fold each over the filling.",
+      "image": "step-05.webp"
+    },
+    {
+      "step": 6,
+      "title": "Finish and serve",
+      "instruction": "Warm folded chillas for 1 minute per side. Shake 30 g whey with 250 ml water and serve both chillas with the shake.",
+      "image": "step-06.webp"
+    }
+  ],
+  "nutrition_estimate": {
+    "kcal": 687.6,
+    "protein_g": 56.8,
+    "carbohydrate_g": 43.9,
+    "fat_g": 32.0,
+    "fiber_g": 8.0
+  },
+  "nutrition_note": "Typical composition estimates; assumes full-fat paneer and whey containing 80% protein by weight; check product labels."
+}

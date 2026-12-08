@@ -1,0 +1,159 @@
+{
+  "recipe_id": "egg-cottage-cheese-wrap",
+  "batch": 10,
+  "title": "Egg & Cottage Cheese Wrap with Fruit and Protein Shake",
+  "images": [
+    "finished.webp",
+    "step-01.webp",
+    "step-02.webp",
+    "step-03.webp",
+    "step-04.webp",
+    "step-05.webp",
+    "step-06.webp"
+  ],
+  "steps": [
+    "Whisk eggs",
+    "Scramble eggs",
+    "Add vegetables",
+    "Fill tortilla",
+    "Toast wrap",
+    "Slice and serve"
+  ],
+  "status": "provisional",
+  "limitations": "Cropped storyboard; ingredient panel omitted due to extra egg; fruit mix, pepper and onion selected to match images; exact portions not visually verifiable; app integration untested.",
+  "servings": 1,
+  "prep_minutes": 8,
+  "cook_minutes": 12,
+  "ingredients": [
+    {
+      "name": "Whole wheat tortilla",
+      "quantity": 60,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Whole eggs",
+      "quantity": 100,
+      "unit": "g",
+      "weight_basis": "raw, without shells (2 eggs)"
+    },
+    {
+      "name": "Cottage cheese 2%",
+      "quantity": 100,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Spinach",
+      "quantity": 30,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Olive oil",
+      "quantity": 3,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Apple",
+      "quantity": 80,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Strawberries",
+      "quantity": 40,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Blueberries",
+      "quantity": 30,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Red bell pepper",
+      "quantity": 30,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Red onion",
+      "quantity": 20,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Whey protein",
+      "quantity": 30,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Water",
+      "quantity": 250,
+      "unit": "ml",
+      "weight_basis": "for shake"
+    },
+    {
+      "name": "Salt",
+      "quantity": 0.5,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Black pepper",
+      "quantity": 0.5,
+      "unit": "g",
+      "weight_basis": "dry"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Whisk eggs",
+      "instruction": "Whisk 2 eggs (100 g) with salt and pepper.",
+      "image": "step-01.webp"
+    },
+    {
+      "step": 2,
+      "title": "Scramble eggs",
+      "instruction": "Heat 3 g oil in a nonstick skillet over medium-low heat. Stir eggs for 2\u20133 minutes.",
+      "image": "step-02.webp"
+    },
+    {
+      "step": 3,
+      "title": "Add vegetables",
+      "instruction": "Add finely diced 30 g pepper, 20 g onion and 30 g spinach. Stir 3\u20134 minutes until vegetables soften and eggs are fully set.",
+      "image": "step-03.webp"
+    },
+    {
+      "step": 4,
+      "title": "Fill tortilla",
+      "instruction": "Place the cooked mixture and 100 g cottage cheese on one 60 g tortilla. Fold sides inward and roll.",
+      "image": "step-04.webp"
+    },
+    {
+      "step": 5,
+      "title": "Toast wrap",
+      "instruction": "Toast seam-side down in a dry skillet over medium heat for 1\u20132 minutes per side.",
+      "image": "step-05.webp"
+    },
+    {
+      "step": 6,
+      "title": "Slice and serve",
+      "instruction": "Cut the single wrap in half. Serve with 80 g apple, 40 g strawberries and 30 g blueberries. Shake 30 g whey with 250 ml water and drink alongside.",
+      "image": "step-06.webp"
+    }
+  ],
+  "nutrition_estimate": {
+    "kcal": 654.5,
+    "protein_g": 55.3,
+    "carbohydrate_g": 61.5,
+    "fat_g": 22.2,
+    "fiber_g": 9.4
+  },
+  "nutrition_note": "Typical composition estimates; tortilla, cottage cheese and whey labels vary."
+}

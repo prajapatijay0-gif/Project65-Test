@@ -1,0 +1,189 @@
+{
+  "recipe_id": "soya-chunks-pulao",
+  "batch": 17,
+  "title": "Soya Chunks Pulao with Vegetable Raita",
+  "images": [
+    "finished.webp",
+    "step-01.webp",
+    "step-02.webp",
+    "step-03.webp",
+    "step-04.webp",
+    "step-05.webp",
+    "step-06.webp"
+  ],
+  "steps": [
+    "Hydrate soya",
+    "Saut\u00e9 aromatics",
+    "Cook masala",
+    "Cook soya and vegetables",
+    "Combine rice",
+    "Prepare raita and serve"
+  ],
+  "status": "provisional",
+  "limitations": "Cropped storyboard; exact visual weights and app integration unverified. Green beans omitted; tomato and red onion added to match imagery.",
+  "servings": 1,
+  "prep_minutes": 10,
+  "cook_minutes": 25,
+  "ingredients": [
+    {
+      "name": "Soya chunks",
+      "quantity": 50,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Basmati rice",
+      "quantity": 150,
+      "unit": "g",
+      "weight_basis": "cooked"
+    },
+    {
+      "name": "Green peas",
+      "quantity": 50,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Carrots",
+      "quantity": 50,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Onion",
+      "quantity": 40,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Greek yogurt 2%",
+      "quantity": 150,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Cucumber",
+      "quantity": 75,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Cooking oil",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Ginger",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Garlic",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Cumin seeds",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Garam masala",
+      "quantity": 2,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Turmeric",
+      "quantity": 0.5,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Coriander",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Salt",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Tomato for pulao",
+      "quantity": 60,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Tomato for raita",
+      "quantity": 30,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Red onion for raita",
+      "quantity": 15,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Water",
+      "quantity": 500,
+      "unit": "ml",
+      "weight_basis": "for boiling soya; drain"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Hydrate soya",
+      "instruction": "Boil 50 g dry soya chunks in 500 ml water for 5\u20138 minutes or as directed on package. Drain, cool and squeeze out excess water.",
+      "image": "step-01.webp"
+    },
+    {
+      "step": 2,
+      "title": "Saut\u00e9 aromatics",
+      "instruction": "Heat 5 g oil on medium. Add 1 g cumin, 40 g sliced onion, 5 g ginger and 5 g garlic. Stir for 3 minutes.",
+      "image": "step-02.webp"
+    },
+    {
+      "step": 3,
+      "title": "Cook masala",
+      "instruction": "Add 60 g diced tomato, 2 g garam masala, 0.5 g turmeric and 0.7 g salt. Cook 4 minutes until soft.",
+      "image": "step-03.webp"
+    },
+    {
+      "step": 4,
+      "title": "Cook soya and vegetables",
+      "instruction": "Add hydrated soya, 50 g peas and 50 g diced carrots. Stir over medium heat for 5\u20137 minutes until tender; add a splash of water if needed.",
+      "image": "step-04.webp"
+    },
+    {
+      "step": 5,
+      "title": "Combine rice",
+      "instruction": "Fold in 150 g cooked basmati rice. Heat thoroughly for 3\u20134 minutes, then garnish with 3 g coriander.",
+      "image": "step-05.webp"
+    },
+    {
+      "step": 6,
+      "title": "Prepare raita and serve",
+      "instruction": "Mix 150 g yogurt, 75 g diced cucumber, 30 g tomato, 15 g red onion, remaining 2 g coriander and 0.3 g salt. Serve the entire pulao and raita as one portion.",
+      "image": "step-06.webp"
+    }
+  ],
+  "nutrition_estimate": {
+    "kcal": 656.6,
+    "protein_g": 51.1,
+    "carbohydrate_g": 92.8,
+    "fat_g": 9.9,
+    "fiber_g": 14.7
+  },
+  "nutrition_note": "Generic composition estimates; check soya and yogurt labels."
+}

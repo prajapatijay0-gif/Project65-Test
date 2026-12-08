@@ -1,0 +1,171 @@
+{
+  "recipe_id": "rajma-rice-yogurt",
+  "batch": 11,
+  "title": "Rajma with Rice & Yogurt",
+  "images": [
+    "finished.webp",
+    "step-01.webp",
+    "step-02.webp",
+    "step-03.webp",
+    "step-04.webp",
+    "step-05.webp",
+    "step-06.webp"
+  ],
+  "steps": [
+    "Prepare ingredients",
+    "Saut\u00e9 aromatics",
+    "Cook tomato masala",
+    "Simmer rajma",
+    "Prepare rice",
+    "Serve yogurt and salad"
+  ],
+  "status": "provisional",
+  "limitations": "Cropped storyboard; salad added to match image; ingredient panel does not show all ingredients; exact visual weights and app integration unverified.",
+  "servings": 1,
+  "prep_minutes": 10,
+  "cook_minutes": 25,
+  "ingredients": [
+    {
+      "name": "Red kidney beans",
+      "quantity": 200,
+      "unit": "g",
+      "weight_basis": "cooked, drained"
+    },
+    {
+      "name": "Basmati rice",
+      "quantity": 150,
+      "unit": "g",
+      "weight_basis": "cooked"
+    },
+    {
+      "name": "Plain yogurt 2%",
+      "quantity": 150,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Onion",
+      "quantity": 65,
+      "unit": "g",
+      "weight_basis": "raw; 50 curry, 15 salad"
+    },
+    {
+      "name": "Tomato",
+      "quantity": 150,
+      "unit": "g",
+      "weight_basis": "raw; 100 curry, 50 salad"
+    },
+    {
+      "name": "Cucumber",
+      "quantity": 50,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Cooking oil",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Ginger",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Garlic",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Cumin seeds",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Garam masala",
+      "quantity": 2,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Turmeric",
+      "quantity": 0.5,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Red chilli powder",
+      "quantity": 0.5,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Fresh coriander",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Salt",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Water",
+      "quantity": 100,
+      "unit": "ml",
+      "weight_basis": "gravy"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Prepare ingredients",
+      "instruction": "Measure 200 g fully cooked drained kidney beans, 150 g cooked rice and 150 g yogurt. Chop vegetables and aromatics. Use canned or fully cooked beans; do not use raw or merely soaked beans.",
+      "image": "step-01.webp"
+    },
+    {
+      "step": 2,
+      "title": "Saut\u00e9 aromatics",
+      "instruction": "Heat 5 g oil over medium heat. Add cumin, 50 g onion, ginger and garlic; stir 4\u20135 minutes.",
+      "image": "step-02.webp"
+    },
+    {
+      "step": 3,
+      "title": "Cook tomato masala",
+      "instruction": "Add 100 g tomato, turmeric, chilli and garam masala; cook 5\u20137 minutes until soft.",
+      "image": "step-03.webp"
+    },
+    {
+      "step": 4,
+      "title": "Simmer rajma",
+      "instruction": "Add cooked beans, 100 ml water and salt. Simmer 10\u201315 minutes, stirring occasionally; garnish with coriander.",
+      "image": "step-04.webp"
+    },
+    {
+      "step": 5,
+      "title": "Prepare rice",
+      "instruction": "Reheat 150 g cooked rice until steaming hot, or cook fresh rice and weigh 150 g after cooking.",
+      "image": "step-05.webp"
+    },
+    {
+      "step": 6,
+      "title": "Serve yogurt and salad",
+      "instruction": "Serve 150 g yogurt with 50 g cucumber, 50 g tomato and 15 g onion. Plate with all the curry and rice.",
+      "image": "step-06.webp"
+    }
+  ],
+  "nutrition_estimate": {
+    "kcal": 674.5,
+    "protein_g": 32.7,
+    "carbohydrate_g": 116.9,
+    "fat_g": 10.5,
+    "fiber_g": 17.7
+  },
+  "nutrition_note": "Calculated from typical per-100g composition estimates, not verified product labels."
+}

@@ -1,0 +1,171 @@
+{
+  "recipe_id": "chicken-tikka-potatoes-salad",
+  "batch": 6,
+  "title": "Chicken Tikka with Roasted Potatoes, Salad and Mint Yogurt",
+  "images": [
+    "finished.webp",
+    "step-01.webp",
+    "step-02.webp",
+    "step-03.webp",
+    "step-04.webp",
+    "step-05.webp",
+    "step-06.webp"
+  ],
+  "steps": [
+    "Measure ingredients",
+    "Marinate chicken",
+    "Roast potatoes",
+    "Grill chicken",
+    "Make mint yogurt",
+    "Prepare salad and serve"
+  ],
+  "status": "provisional",
+  "limitations": "Cropped storyboard; lettuce added to match visible salad. Exact portions not visually verifiable; app integration untested.",
+  "servings": 1,
+  "prep_minutes": 40,
+  "cook_minutes": 35,
+  "ingredients": [
+    {
+      "name": "Chicken breast",
+      "quantity": 200,
+      "unit": "g",
+      "weight_basis": "cooked"
+    },
+    {
+      "name": "Potatoes",
+      "quantity": 200,
+      "unit": "g",
+      "weight_basis": "cooked"
+    },
+    {
+      "name": "Greek yogurt 0% (marinade)",
+      "quantity": 50,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Greek yogurt 0% (dip)",
+      "quantity": 50,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Cucumber",
+      "quantity": 75,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Tomato",
+      "quantity": 50,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Red onion",
+      "quantity": 25,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Olive oil",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Lemon juice",
+      "quantity": 15,
+      "unit": "ml",
+      "weight_basis": "liquid"
+    },
+    {
+      "name": "Garlic",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Ginger",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Tikka masala powder",
+      "quantity": 3,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Paprika",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Mint",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Salt",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Lettuce",
+      "quantity": 25,
+      "unit": "g",
+      "weight_basis": "raw"
+    }
+  ],
+  "step_details": [
+    {
+      "step": 1,
+      "title": "Measure ingredients",
+      "instruction": "Start with approximately 260\u2013280 g raw chicken and 230\u2013250 g raw potatoes; weigh after cooking to serve 200 g of each. Wash and chop vegetables.",
+      "image": "step-01.webp"
+    },
+    {
+      "step": 2,
+      "title": "Marinate chicken",
+      "instruction": "Mix 50 g yogurt, garlic, ginger, tikka masala, paprika, 10 ml lemon juice and half the salt. Coat chicken and refrigerate 30 minutes.",
+      "image": "step-02.webp"
+    },
+    {
+      "step": 3,
+      "title": "Roast potatoes",
+      "instruction": "Toss potato cubes with 3 g oil and remaining salt. Roast at 220\u00b0C for 25\u201335 minutes until tender and golden; weigh 200 g cooked.",
+      "image": "step-03.webp"
+    },
+    {
+      "step": 4,
+      "title": "Grill chicken",
+      "instruction": "Brush grill pan with remaining 2 g oil. Cook chicken over medium-high heat, turning until internal temperature reaches 74\u00b0C (165\u00b0F), about 10\u201315 minutes. Weigh 200 g cooked.",
+      "image": "step-04.webp"
+    },
+    {
+      "step": 5,
+      "title": "Make mint yogurt",
+      "instruction": "Mix 50 g yogurt with 5 g chopped mint and remaining 5 ml lemon juice. Use clean utensils, separate from raw chicken.",
+      "image": "step-05.webp"
+    },
+    {
+      "step": 6,
+      "title": "Prepare salad and serve",
+      "instruction": "Combine cucumber, tomato, onion and lettuce. Serve with 200 g cooked chicken, 200 g cooked potatoes and mint yogurt.",
+      "image": "step-06.webp"
+    }
+  ],
+  "nutrition_estimate": {
+    "kcal": 682.0,
+    "protein_g": 79.9,
+    "carbohydrate_g": 59.8,
+    "fat_g": 13.7,
+    "fiber_g": 7.7
+  },
+  "nutrition_note": "Typical food composition estimates; assumes all marinade consumed, 0% yogurt, and oil counted separately. Actual labels and marinade retention vary."
+}

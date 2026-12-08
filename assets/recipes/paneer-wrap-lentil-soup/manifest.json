@@ -1,0 +1,189 @@
+{
+  "recipe_id": "paneer-wrap-lentil-soup",
+  "batch": 20,
+  "title": "Paneer Wrap with Lentil Soup",
+  "images": [
+    "finished.webp",
+    "step-01.webp",
+    "step-02.webp",
+    "step-03.webp",
+    "step-04.webp",
+    "step-05.webp",
+    "step-06.webp"
+  ],
+  "steps": [
+    "Measure ingredients",
+    "Cook paneer filling",
+    "Simmer lentil soup",
+    "Fill tortilla",
+    "Fold wrap",
+    "Grill and serve"
+  ],
+  "status": "provisional",
+  "limitations": "Cropped storyboard; darker than style C; grill panel shows two wraps instead of one. Exact visual weights and application integration unverified.",
+  "servings": 1,
+  "prep_minutes": 15,
+  "cook_minutes": 30,
+  "ingredients": [
+    {
+      "name": "Paneer",
+      "quantity": 150,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Whole wheat tortilla",
+      "quantity": 60,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Mixed red and green bell peppers",
+      "quantity": 40,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Onion",
+      "quantity": 40,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Lettuce",
+      "quantity": 20,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Red lentils",
+      "quantity": 40,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Tomato",
+      "quantity": 60,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Carrot",
+      "quantity": 40,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Cooking oil",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Garlic",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Ginger",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Cumin",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Turmeric",
+      "quantity": 0.5,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Paprika",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Lemon juice",
+      "quantity": 10,
+      "unit": "ml",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Salt",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Water",
+      "quantity": 250,
+      "unit": "ml",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Plain Greek yogurt",
+      "quantity": 15,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Fresh coriander",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Measure ingredients",
+      "instruction": "Weigh all ingredients. Dice paneer, peppers, onion, tomato and carrot; rinse lentils. Use only one tortilla.",
+      "image": "step-01.webp"
+    },
+    {
+      "step": 2,
+      "title": "Cook paneer filling",
+      "instruction": "Heat 3 g oil, saut\u00e9 half the onion, peppers and half the garlic and ginger. Add paneer, paprika and half the cumin; cook 5\u20137 minutes.",
+      "image": "step-02.webp"
+    },
+    {
+      "step": 3,
+      "title": "Simmer lentil soup",
+      "instruction": "Heat remaining 2 g oil, saut\u00e9 remaining onion, garlic and ginger, tomato and carrot. Add lentils, remaining cumin, turmeric and 250 ml water. Simmer 20\u201325 minutes until soft; add water if needed. Season with salt and coriander.",
+      "image": "step-03.webp"
+    },
+    {
+      "step": 4,
+      "title": "Fill tortilla",
+      "instruction": "Place lettuce, all cooked paneer filling and 15 g yogurt on one tortilla.",
+      "image": "step-04.webp"
+    },
+    {
+      "step": 5,
+      "title": "Fold wrap",
+      "instruction": "Fold sides inward and roll tightly.",
+      "image": "step-05.webp"
+    },
+    {
+      "step": 6,
+      "title": "Grill and serve",
+      "instruction": "Toast seam-side down in a dry pan for 2\u20133 minutes per side. Cut into two halves and serve with all soup and lemon juice. The image shows two wraps; eat only the single prescribed wrap.",
+      "image": "step-06.webp"
+    }
+  ],
+  "nutrition_estimate": {
+    "kcal": 859.0,
+    "protein_g": 46.7,
+    "carbohydrate_g": 79.3,
+    "fat_g": 41.4,
+    "fiber_g": 12.4
+  },
+  "nutrition_note": "Generic food composition estimates, full-fat paneer; check product labels."
+}

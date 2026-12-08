@@ -1,0 +1,183 @@
+{
+  "recipe_id": "chicken-curry-roti",
+  "batch": 9,
+  "title": "Chicken Curry with Roti and Salad",
+  "images": [
+    "finished.webp",
+    "step-01.webp",
+    "step-02.webp",
+    "step-03.webp",
+    "step-04.webp",
+    "step-05.webp",
+    "step-06.webp"
+  ],
+  "steps": [
+    "Saut\u00e9 onions",
+    "Make masala",
+    "Add chicken",
+    "Simmer curry",
+    "Cook rotis",
+    "Prepare salad and serve"
+  ],
+  "status": "provisional",
+  "limitations": "Cropped storyboard; exact portions not visually verifiable; salad changed to match image; app integration untested.",
+  "servings": 1,
+  "prep_minutes": 15,
+  "cook_minutes": 30,
+  "ingredients": [
+    {
+      "name": "Chicken breast",
+      "quantity": 200,
+      "unit": "g",
+      "weight_basis": "cooked"
+    },
+    {
+      "name": "Whole wheat flour",
+      "quantity": 60,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Onion",
+      "quantity": 60,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Tomato",
+      "quantity": 100,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Cucumber",
+      "quantity": 75,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Salad tomato",
+      "quantity": 50,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Red onion for salad",
+      "quantity": 25,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Cooking oil",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Ginger",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Garlic",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Cumin seeds",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Garam masala",
+      "quantity": 2,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Turmeric",
+      "quantity": 0.5,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Red chilli powder",
+      "quantity": 0.5,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Fresh coriander",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Salt",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Water for curry",
+      "quantity": 100,
+      "unit": "ml",
+      "weight_basis": ""
+    },
+    {
+      "name": "Water for dough",
+      "quantity": 40,
+      "unit": "ml",
+      "weight_basis": "approximate"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Saut\u00e9 onions",
+      "instruction": "Heat 5 g oil on medium heat. Add cumin and 60 g onion; cook 5 minutes. Add ginger and garlic for 1 minute.",
+      "image": "step-01.webp"
+    },
+    {
+      "step": 2,
+      "title": "Make masala",
+      "instruction": "Add 100 g tomato, turmeric, chilli and garam masala. Cook 5\u20137 minutes until soft.",
+      "image": "step-02.webp"
+    },
+    {
+      "step": 3,
+      "title": "Add chicken",
+      "instruction": "Add approximately 260 g raw diced chicken breast (yield varies); stir over medium heat for 3 minutes.",
+      "image": "step-03.webp"
+    },
+    {
+      "step": 4,
+      "title": "Simmer curry",
+      "instruction": "Add 100 ml water and salt; simmer 10\u201315 minutes until chicken reaches 74\u00b0C internally. Weigh out 200 g cooked chicken, serve with gravy and coriander.",
+      "image": "step-04.webp"
+    },
+    {
+      "step": 5,
+      "title": "Cook rotis",
+      "instruction": "Knead 60 g flour with approximately 40 ml water. Divide into two, roll thin and cook on a hot dry skillet 1\u20132 minutes per side.",
+      "image": "step-05.webp"
+    },
+    {
+      "step": 6,
+      "title": "Prepare salad and serve",
+      "instruction": "Mix 75 g cucumber, 50 g tomato and 25 g red onion. Serve with curry and both rotis.",
+      "image": "step-06.webp"
+    }
+  ],
+  "nutrition_estimate": {
+    "kcal": 675,
+    "protein_g": 74,
+    "carbohydrate_g": 65,
+    "fat_g": 15,
+    "fiber_g": 11
+  },
+  "nutrition_note": "Approximate typical food composition values; cooked chicken weight, dry flour; product labels vary."
+}

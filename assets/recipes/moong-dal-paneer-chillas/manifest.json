@@ -1,0 +1,154 @@
+{
+  "recipe_id": "moong-dal-paneer-chillas",
+  "batch": 7,
+  "title": "Moong Dal Chillas Stuffed with Paneer and Protein Shake",
+  "images": [
+    "finished.webp",
+    "step-01.webp",
+    "step-02.webp",
+    "step-03.webp",
+    "step-04.webp",
+    "step-05.webp",
+    "step-06.webp"
+  ],
+  "steps": [
+    "Measure ingredients",
+    "Soak dal",
+    "Blend batter",
+    "Cook filling",
+    "Cook chillas",
+    "Fill and serve"
+  ],
+  "status": "provisional",
+  "limitations": "Cropped storyboard; exact weights not visually verifiable; shake preparation not separately pictured; app integration untested.",
+  "servings": 1,
+  "prep_minutes": 15,
+  "cook_minutes": 20,
+  "soak_minutes": 180,
+  "ingredients": [
+    {
+      "name": "Yellow split moong dal",
+      "quantity": 60,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Paneer",
+      "quantity": 100,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Onion",
+      "quantity": 30,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Green chilli",
+      "quantity": 3,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Ginger",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Fresh coriander",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Cumin seeds",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Turmeric",
+      "quantity": 0.5,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Cooking oil",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Salt",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Whey protein",
+      "quantity": 30,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Water for batter",
+      "quantity": 80,
+      "unit": "ml",
+      "weight_basis": "approximate"
+    },
+    {
+      "name": "Water for shake",
+      "quantity": 250,
+      "unit": "ml",
+      "weight_basis": "liquid"
+    }
+  ],
+  "step_details": [
+    {
+      "step": 1,
+      "title": "Measure ingredients",
+      "instruction": "Weigh all ingredients. Chop onion, chilli, ginger and coriander; crumble 100 g paneer.",
+      "image": "step-01.webp"
+    },
+    {
+      "step": 2,
+      "title": "Soak dal",
+      "instruction": "Rinse 60 g dry dal and soak in ample water for 3\u20134 hours. Drain and discard soaking water.",
+      "image": "step-02.webp"
+    },
+    {
+      "step": 3,
+      "title": "Blend batter",
+      "instruction": "Blend drained dal with ginger, chilli, cumin, turmeric, half the salt and approximately 80 ml water until pourable.",
+      "image": "step-03.webp"
+    },
+    {
+      "step": 4,
+      "title": "Cook filling",
+      "instruction": "Heat 2 g oil over medium heat. Saut\u00e9 onion for 2\u20133 minutes; add paneer, coriander and remaining salt. Stir for 2 minutes. Divide into three portions.",
+      "image": "step-04.webp"
+    },
+    {
+      "step": 5,
+      "title": "Cook chillas",
+      "instruction": "Divide batter into three equal portions. Use remaining 3 g oil across three chillas in a nonstick pan over medium heat. Spread thinly and cook 2\u20133 minutes per side until set and golden.",
+      "image": "step-05.webp"
+    },
+    {
+      "step": 6,
+      "title": "Fill and serve",
+      "instruction": "Fill each chilla with one-third of the paneer mixture and fold. Shake 30 g whey with 250 ml water and serve alongside all three chillas.",
+      "image": "step-06.webp"
+    }
+  ],
+  "nutrition_estimate": {
+    "kcal": 660,
+    "protein_g": 57,
+    "carbohydrate_g": 46,
+    "fat_g": 29,
+    "fiber_g": 7
+  },
+  "nutrition_note": "Approximate typical values assuming full-fat paneer and 30 g whey with 24 g protein; product labels vary."
+}

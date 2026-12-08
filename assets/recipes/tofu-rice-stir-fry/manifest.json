@@ -1,0 +1,153 @@
+{
+  "recipe_id": "tofu-rice-stir-fry",
+  "batch": 8,
+  "title": "Tofu Stir-Fry with Rice and Vegetables",
+  "images": [
+    "finished.webp",
+    "step-01.webp",
+    "step-02.webp",
+    "step-03.webp",
+    "step-04.webp",
+    "step-05.webp",
+    "step-06.webp"
+  ],
+  "steps": [
+    "Prepare ingredients",
+    "Marinate tofu",
+    "Sear tofu",
+    "Stir-fry vegetables",
+    "Combine",
+    "Serve"
+  ],
+  "status": "provisional",
+  "limitations": "Cropped storyboard; exact weights and rice variety not visually verifiable; app integration untested.",
+  "servings": 1,
+  "prep_minutes": 15,
+  "cook_minutes": 15,
+  "ingredients": [
+    {
+      "name": "Firm tofu",
+      "quantity": 200,
+      "unit": "g",
+      "weight_basis": "drained"
+    },
+    {
+      "name": "Basmati rice",
+      "quantity": 150,
+      "unit": "g",
+      "weight_basis": "cooked"
+    },
+    {
+      "name": "Broccoli",
+      "quantity": 80,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Bell peppers",
+      "quantity": 60,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Carrots",
+      "quantity": 60,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Sesame oil",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Low-sodium soy sauce",
+      "quantity": 15,
+      "unit": "ml",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Garlic",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Ginger",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Black pepper",
+      "quantity": 0.5,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Spring onion",
+      "quantity": 10,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Sesame seeds",
+      "quantity": 3,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Water",
+      "quantity": 30,
+      "unit": "ml",
+      "weight_basis": "approximate"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Prepare ingredients",
+      "instruction": "Weigh all ingredients. Pat tofu dry and cube it; chop vegetables, garlic, ginger and spring onion. Use 150 g cooked rice.",
+      "image": "step-01.webp"
+    },
+    {
+      "step": 2,
+      "title": "Marinate tofu",
+      "instruction": "Toss 200 g tofu with half the soy sauce, garlic, ginger and pepper. Rest 10 minutes.",
+      "image": "step-02.webp"
+    },
+    {
+      "step": 3,
+      "title": "Sear tofu",
+      "instruction": "Heat 3 g sesame oil in a nonstick pan over medium-high heat. Sear tofu 6\u20138 minutes, turning until golden. Remove.",
+      "image": "step-03.webp"
+    },
+    {
+      "step": 4,
+      "title": "Stir-fry vegetables",
+      "instruction": "Add remaining 2 g oil, broccoli, carrots and peppers. Stir-fry 4\u20135 minutes; add a splash of water if needed.",
+      "image": "step-04.webp"
+    },
+    {
+      "step": 5,
+      "title": "Combine",
+      "instruction": "Return tofu to pan, add remaining soy sauce and water as needed. Toss 2 minutes until hot.",
+      "image": "step-05.webp"
+    },
+    {
+      "step": 6,
+      "title": "Serve",
+      "instruction": "Serve all tofu and vegetables with 150 g hot cooked rice. Sprinkle 10 g spring onion and 3 g sesame seeds.",
+      "image": "step-06.webp"
+    }
+  ],
+  "nutrition_estimate": {
+    "kcal": 610,
+    "protein_g": 43,
+    "carbohydrate_g": 62,
+    "fat_g": 24,
+    "fiber_g": 10
+  },
+  "nutrition_note": "Typical values assuming firm tofu 144 kcal and 17 g protein per 100 g; labels vary."
+}

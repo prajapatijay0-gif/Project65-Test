@@ -1,0 +1,117 @@
+{
+  "recipe_id": "greek-yogurt-oats-banana-nuts",
+  "batch": 19,
+  "title": "Greek Yogurt with Oats, Banana, Nuts & Protein Shake",
+  "images": [
+    "finished.webp",
+    "step-01.webp",
+    "step-02.webp",
+    "step-03.webp",
+    "step-04.webp",
+    "step-05.webp",
+    "step-06.webp"
+  ],
+  "steps": [
+    "Measure ingredients",
+    "Mix oats and yogurt",
+    "Slice banana",
+    "Chop nuts",
+    "Assemble bowl",
+    "Prepare shake"
+  ],
+  "status": "provisional",
+  "limitations": "Cropped generated storyboards; exact visual weights and application integration unverified.",
+  "servings": 1,
+  "prep_minutes": 15,
+  "cook_minutes": 0,
+  "ingredients": [
+    {
+      "name": "Greek yogurt, 0% fat",
+      "quantity": 250,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Rolled oats",
+      "quantity": 50,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Banana",
+      "quantity": 120,
+      "unit": "g",
+      "weight_basis": "peeled"
+    },
+    {
+      "name": "Almonds",
+      "quantity": 10,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Walnuts",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Chocolate whey protein",
+      "quantity": 30,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Water",
+      "quantity": 250,
+      "unit": "ml",
+      "weight_basis": "as sold"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Measure ingredients",
+      "instruction": "Weigh 250 g yogurt, 50 g oats, 120 g peeled banana, 10 g almonds, 5 g walnuts and 30 g whey.",
+      "image": "step-01.webp"
+    },
+    {
+      "step": 2,
+      "title": "Mix oats and yogurt",
+      "instruction": "Stir the 50 g dry oats into 250 g yogurt. Rest 10 minutes to soften.",
+      "image": "step-02.webp"
+    },
+    {
+      "step": 3,
+      "title": "Slice banana",
+      "instruction": "Slice the 120 g peeled banana.",
+      "image": "step-03.webp"
+    },
+    {
+      "step": 4,
+      "title": "Chop nuts",
+      "instruction": "Roughly chop 10 g almonds and 5 g walnuts.",
+      "image": "step-04.webp"
+    },
+    {
+      "step": 5,
+      "title": "Assemble bowl",
+      "instruction": "Top the yogurt and oats with all the measured banana and nuts.",
+      "image": "step-05.webp"
+    },
+    {
+      "step": 6,
+      "title": "Prepare shake",
+      "instruction": "Add 30 g chocolate whey to 250 ml water, close shaker and shake until smooth. Serve alongside bowl.",
+      "image": "step-06.webp"
+    }
+  ],
+  "nutrition_estimate": {
+    "kcal": 654.4,
+    "protein_g": 60.2,
+    "carbohydrate_g": 76.1,
+    "fat_g": 14.4,
+    "fiber_g": 9.8
+  },
+  "nutrition_note": "Generic food composition estimates; whey assumes 120 kcal and 24 g protein per 30 g. Check labels."
+}

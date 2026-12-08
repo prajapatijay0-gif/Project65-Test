@@ -1,0 +1,160 @@
+{
+  "recipe_id": "peri-peri-chicken-couscous",
+  "batch": 12,
+  "title": "Peri-Peri Chicken with Couscous & Vegetables",
+  "images": [
+    "finished.webp",
+    "step-01.webp",
+    "step-02.webp",
+    "step-03.webp",
+    "step-04.webp",
+    "step-05.webp",
+    "step-06.webp"
+  ],
+  "steps": [
+    "Prepare ingredients",
+    "Marinate chicken",
+    "Grill chicken",
+    "Cook vegetables",
+    "Cook couscous",
+    "Plate and serve"
+  ],
+  "status": "provisional",
+  "limitations": "Cropped storyboard; exact visual portions unverified; app integration untested. Pearl couscous, mixed peppers and parsley selected to match image.",
+  "servings": 1,
+  "prep_minutes": 10,
+  "cook_minutes": 25,
+  "marinate_minutes": 30,
+  "ingredients": [
+    {
+      "name": "Chicken breast",
+      "quantity": 200,
+      "unit": "g",
+      "weight_basis": "cooked"
+    },
+    {
+      "name": "Pearl couscous",
+      "quantity": 150,
+      "unit": "g",
+      "weight_basis": "cooked"
+    },
+    {
+      "name": "Broccoli",
+      "quantity": 80,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Red and yellow bell pepper",
+      "quantity": 60,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Zucchini",
+      "quantity": 60,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Olive oil",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Lemon juice",
+      "quantity": 15,
+      "unit": "ml",
+      "weight_basis": "fresh"
+    },
+    {
+      "name": "Garlic",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Smoked paprika",
+      "quantity": 2,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Cayenne",
+      "quantity": 0.5,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Oregano",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Black pepper",
+      "quantity": 0.5,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Salt",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Parsley",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Prepare ingredients",
+      "instruction": "Cut vegetables and measure seasonings. Start with about 260\u2013280 g raw chicken; final serving is 200 g cooked.",
+      "image": "step-01.webp"
+    },
+    {
+      "step": 2,
+      "title": "Marinate chicken",
+      "instruction": "Mix lemon juice, garlic, spices, salt and 3 g oil. Coat chicken and refrigerate 30 minutes.",
+      "image": "step-02.webp"
+    },
+    {
+      "step": 3,
+      "title": "Grill chicken",
+      "instruction": "Grill over medium-high heat, turning as needed, until centre reaches 74\u00b0C (165\u00b0F). Rest 5 minutes and weigh 200 g cooked.",
+      "image": "step-03.webp"
+    },
+    {
+      "step": 4,
+      "title": "Cook vegetables",
+      "instruction": "Saut\u00e9 broccoli, peppers and zucchini in remaining 2 g oil for 6\u20138 minutes over medium-high heat.",
+      "image": "step-04.webp"
+    },
+    {
+      "step": 5,
+      "title": "Cook couscous",
+      "instruction": "Cook pearl couscous according to package directions, drain and weigh 150 g cooked. Stir in parsley.",
+      "image": "step-05.webp"
+    },
+    {
+      "step": 6,
+      "title": "Plate and serve",
+      "instruction": "Serve 200 g cooked chicken, 150 g cooked couscous and the entire cooked vegetable portion.",
+      "image": "step-06.webp"
+    }
+  ],
+  "nutrition_estimate": {
+    "kcal": 621.9,
+    "protein_g": 72.3,
+    "carbohydrate_g": 50.9,
+    "fat_g": 13.7,
+    "fiber_g": 7.7
+  },
+  "nutrition_note": "Typical composition estimates; product labels and cooking yield vary."
+}

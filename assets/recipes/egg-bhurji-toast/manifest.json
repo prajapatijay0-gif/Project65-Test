@@ -1,0 +1,159 @@
+{
+  "recipe_id": "egg-bhurji-toast",
+  "batch": 16,
+  "title": "Indian-Style Egg Bhurji with Toast, Fruit & Protein Shake",
+  "images": [
+    "finished.webp",
+    "step-01.webp",
+    "step-02.webp",
+    "step-03.webp",
+    "step-04.webp",
+    "step-05.webp",
+    "step-06.webp"
+  ],
+  "steps": [
+    "Whisk eggs",
+    "Saut\u00e9 aromatics",
+    "Cook tomato masala",
+    "Scramble eggs",
+    "Toast bread and prepare fruit",
+    "Mix shake and serve"
+  ],
+  "status": "provisional",
+  "limitations": "Cropped storyboard; exact visual weights and app integration unverified. Orange preparation is written but not separately pictured.",
+  "servings": 1,
+  "prep_minutes": 8,
+  "cook_minutes": 12,
+  "ingredients": [
+    {
+      "name": "Whole eggs",
+      "quantity": 100,
+      "unit": "g",
+      "weight_basis": "raw without shells; 2 eggs"
+    },
+    {
+      "name": "Egg whites",
+      "quantity": 150,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Whole wheat bread",
+      "quantity": 60,
+      "unit": "g",
+      "weight_basis": "2 slices"
+    },
+    {
+      "name": "Onion",
+      "quantity": 40,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Tomato",
+      "quantity": 60,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Green chilli",
+      "quantity": 3,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Fresh coriander",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Cumin seeds",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Turmeric",
+      "quantity": 0.5,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Cooking oil",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Salt",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Orange",
+      "quantity": 130,
+      "unit": "g",
+      "weight_basis": "peeled edible portion"
+    },
+    {
+      "name": "Chocolate whey protein",
+      "quantity": 30,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Water for shake",
+      "quantity": 250,
+      "unit": "ml",
+      "weight_basis": "liquid"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Whisk eggs",
+      "instruction": "Whisk 2 whole eggs (100 g) and 150 g egg whites until combined.",
+      "image": "step-01.webp"
+    },
+    {
+      "step": 2,
+      "title": "Saut\u00e9 aromatics",
+      "instruction": "Heat 5 g oil over medium heat. Add 1 g cumin for 20 seconds, then 40 g chopped onion and 3 g green chilli; saut\u00e9 3 minutes.",
+      "image": "step-02.webp"
+    },
+    {
+      "step": 3,
+      "title": "Cook tomato masala",
+      "instruction": "Add 60 g chopped tomato, 0.5 g turmeric and 1 g salt. Cook 3\u20134 minutes over medium heat.",
+      "image": "step-03.webp"
+    },
+    {
+      "step": 4,
+      "title": "Scramble eggs",
+      "instruction": "Add egg mixture and stir gently over medium-low heat for 3\u20135 minutes until fully set (71\u00b0C). Stir in 5 g coriander.",
+      "image": "step-04.webp"
+    },
+    {
+      "step": 5,
+      "title": "Toast bread and prepare fruit",
+      "instruction": "Toast both slices (60 g) without additional oil. Peel and weigh 130 g orange segments.",
+      "image": "step-05.webp"
+    },
+    {
+      "step": 6,
+      "title": "Mix shake and serve",
+      "instruction": "Shake 30 g chocolate whey with 250 ml water. Serve all bhurji, both toast slices, orange and shake as one meal.",
+      "image": "step-06.webp"
+    }
+  ],
+  "nutrition_estimate": {
+    "kcal": 629.0,
+    "protein_g": 63.3,
+    "carbohydrate_g": 52.0,
+    "fat_g": 19.9,
+    "fiber_g": 9.1
+  },
+  "nutrition_note": "Generic food composition estimates; whey and bread labels vary."
+}

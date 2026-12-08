@@ -1,0 +1,123 @@
+{
+  "recipe_id": "greek-yogurt-oats-berries",
+  "batch": 4,
+  "title": "Greek yogurt, oats, berries, almonds and protein shake",
+  "images": [
+    "finished.webp",
+    "step-01.webp",
+    "step-02.webp",
+    "step-03.webp",
+    "step-04.webp",
+    "step-05.webp",
+    "step-06.webp"
+  ],
+  "steps": [
+    "Measure ingredients",
+    "Cook oats",
+    "Mix yogurt",
+    "Chop almonds",
+    "Add toppings",
+    "Serve with shake"
+  ],
+  "status": "provisional",
+  "limitations": "Images cropped from a seven-panel collage; exact portions not visually verifiable. Final stage shows serving rather than shake mixing. App integration untested.",
+  "servings": 1,
+  "prep_minutes": 8,
+  "cook_minutes": 7,
+  "ingredients": [
+    {
+      "name": "Rolled oats",
+      "quantity": 60,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Greek yogurt 0%",
+      "quantity": 200,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Blueberries",
+      "quantity": 50,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Strawberries",
+      "quantity": 50,
+      "unit": "g",
+      "weight_basis": "raw, hulled"
+    },
+    {
+      "name": "Almonds",
+      "quantity": 15,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Whey protein",
+      "quantity": 30,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Water for shake",
+      "quantity": 250,
+      "unit": "ml",
+      "weight_basis": "liquid"
+    },
+    {
+      "name": "Water for oats",
+      "quantity": 180,
+      "unit": "ml",
+      "weight_basis": "liquid"
+    }
+  ],
+  "step_details": [
+    {
+      "step": 1,
+      "title": "Measure ingredients",
+      "instruction": "Weigh all ingredients; rinse berries and hull strawberries.",
+      "image": "step-01.webp"
+    },
+    {
+      "step": 2,
+      "title": "Cook oats",
+      "instruction": "Simmer 60 g oats with 180 ml water over medium-low heat for 5\u20137 minutes, stirring. Cool slightly.",
+      "image": "step-02.webp"
+    },
+    {
+      "step": 3,
+      "title": "Mix yogurt",
+      "instruction": "Stir 200 g Greek yogurt into the cooled oats.",
+      "image": "step-03.webp"
+    },
+    {
+      "step": 4,
+      "title": "Chop almonds",
+      "instruction": "Roughly chop 15 g almonds on a clean board.",
+      "image": "step-04.webp"
+    },
+    {
+      "step": 5,
+      "title": "Add toppings",
+      "instruction": "Slice 50 g strawberries and add with 50 g blueberries and all 15 g almonds.",
+      "image": "step-05.webp"
+    },
+    {
+      "step": 6,
+      "title": "Serve with shake",
+      "instruction": "Shake 30 g whey with 250 ml water in a closed shaker. Serve the entire bowl and shake as one meal.",
+      "image": "step-06.webp"
+    }
+  ],
+  "nutrition_estimate": {
+    "kcal": 596.8,
+    "protein_g": 56.1,
+    "carbohydrate_g": 65.1,
+    "fat_g": 14.5,
+    "fiber_g": 10.1
+  },
+  "nutrition_note": "Typical composition estimates; whey assumed 120 kcal, 24 g protein, 3 g carbs, 2 g fat per 30 g. Check product labels."
+}

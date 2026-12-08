@@ -1,0 +1,184 @@
+{
+  "recipe_id": "tandoori-chicken-roti",
+  "batch": 15,
+  "title": "Tandoori Chicken with Roti, Yogurt & Salad",
+  "images": [
+    "finished.webp",
+    "step-01.webp",
+    "step-02.webp",
+    "step-03.webp",
+    "step-04.webp",
+    "step-05.webp",
+    "step-06.webp"
+  ],
+  "steps": [
+    "Marinate chicken",
+    "Grill chicken",
+    "Prepare roti dough",
+    "Cook rotis",
+    "Prepare yogurt",
+    "Prepare salad and serve"
+  ],
+  "status": "provisional",
+  "limitations": "Cropped storyboard; exact portions and app integration unverified.",
+  "servings": 1,
+  "prep_minutes": 20,
+  "cook_minutes": 25,
+  "marination_minutes": 30,
+  "ingredients": [
+    {
+      "name": "Chicken breast",
+      "quantity": 200,
+      "unit": "g",
+      "weight_basis": "cooked"
+    },
+    {
+      "name": "Whole wheat flour",
+      "quantity": 60,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Greek yogurt for marinade",
+      "quantity": 50,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Plain yogurt for serving",
+      "quantity": 100,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Cucumber",
+      "quantity": 75,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Tomato",
+      "quantity": 50,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Red onion",
+      "quantity": 25,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Lettuce",
+      "quantity": 25,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Fresh coriander",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Cooking oil",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Lemon juice",
+      "quantity": 15,
+      "unit": "ml",
+      "weight_basis": "as sold"
+    },
+    {
+      "name": "Ginger",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Garlic",
+      "quantity": 5,
+      "unit": "g",
+      "weight_basis": "raw"
+    },
+    {
+      "name": "Tandoori masala",
+      "quantity": 3,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Kashmiri chilli powder",
+      "quantity": 2,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Turmeric",
+      "quantity": 0.5,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Salt",
+      "quantity": 1,
+      "unit": "g",
+      "weight_basis": "dry"
+    },
+    {
+      "name": "Water for dough",
+      "quantity": 40,
+      "unit": "ml",
+      "weight_basis": "approximate"
+    }
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Marinate chicken",
+      "instruction": "Start with about 260\u2013280 g raw chicken breast; final cooked portion is 200 g. Mix 50 g Greek yogurt, 10 ml lemon juice, 5 g each ginger and garlic, 3 g tandoori masala, 1.5 g chilli, 0.5 g turmeric and 0.5 g salt. Coat chicken and refrigerate 30 minutes.",
+      "image": "step-01.webp"
+    },
+    {
+      "step": 2,
+      "title": "Grill chicken",
+      "instruction": "Brush with 5 g oil and grill over medium-high heat, turning, until the thickest part reaches 74\u00b0C (165\u00b0F), about 12\u201318 minutes depending on thickness. Rest 5 minutes and weigh 200 g cooked.",
+      "image": "step-02.webp"
+    },
+    {
+      "step": 3,
+      "title": "Prepare roti dough",
+      "instruction": "Mix 60 g flour, 0.25 g salt and about 40 ml water. Knead 3\u20135 minutes and rest 10 minutes.",
+      "image": "step-03.webp"
+    },
+    {
+      "step": 4,
+      "title": "Cook rotis",
+      "instruction": "Divide dough into two equal balls, roll thin and cook on a hot dry skillet about 1\u20132 minutes per side until browned.",
+      "image": "step-04.webp"
+    },
+    {
+      "step": 5,
+      "title": "Prepare yogurt",
+      "instruction": "Stir 100 g plain yogurt with 2 g coriander and remaining 0.5 g chilli powder.",
+      "image": "step-05.webp"
+    },
+    {
+      "step": 6,
+      "title": "Prepare salad and serve",
+      "instruction": "Combine 75 g cucumber, 50 g tomato, 25 g onion, 25 g lettuce, remaining 3 g coriander, 5 ml lemon juice and 0.25 g salt. Serve with 200 g cooked chicken, both rotis and all serving yogurt.",
+      "image": "step-06.webp"
+    }
+  ],
+  "nutrition_estimate": {
+    "kcal": 739,
+    "protein_g": 82.5,
+    "carbohydrate_g": 66.3,
+    "fat_g": 16.3,
+    "fiber_g": 9.7
+  },
+  "nutrition_note": "Generic composition estimates, assumes all marinade consumed and low-fat yogurt; actual labels and marinade retention vary."
+}
